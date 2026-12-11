@@ -292,7 +292,7 @@ window.PORTFOLIO_DATA = {
     subtitle:
       "Have an internship opportunity, freelance brief, or collaboration idea? Reach out directly by email, LinkedIn, or the form below.",
     email: "mayankkumar.gohil6474@gmail.com",
-    linkedinUrl: "[LINKEDIN_URL]",
+    linkedinUrl: "https://www.linkedin.com/in/mayank-gohil-082914372/",
     formspreeEndpoint: "[FORMSPREE_ENDPOINT]", // e.g. "https://formspree.io/f/yourFormId" — falls back to mailto: if left as placeholder
   },
 
@@ -301,7 +301,7 @@ window.PORTFOLIO_DATA = {
       "Developer portfolio of Mayank Gohil — focused on clean architecture, expressive Neo-Brutalist UI, and dependable web software.",
     socials: [
       { label: "GitHub", icon: "lucide:github", url: "[GITHUB_URL]" },
-      { label: "LinkedIn", icon: "lucide:linkedin", url: "[LINKEDIN_URL]" },
+      { label: "LinkedIn", icon: "lucide:linkedin", url: "https://www.linkedin.com/in/mayank-gohil-082914372/" },
       { label: "Twitter / X", icon: "lucide:twitter", url: "[TWITTER_X_URL]" },
       { label: "Email", icon: "lucide:mail", url: "mailto:mayankkumar.gohil6474@gmail.com" },
     ],
