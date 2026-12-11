@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <!-- =========================================================================
+       SEO, VIEWPORT & METADATA
+       ========================================================================= -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayank Gohil — Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Mayank Gohil — Second-Year Computer Engineering Student at SVIT, Gujarat."
+  />
+  <meta name="author" content="Mayank Gohil" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mayank Gohil — Developer Portfolio" />
+  <meta
+    property="og:description"
+    content="Portfolio of Mayank Gohil — Second-Year Computer Engineering Student at SVIT, Gujarat."
+  />
+  <meta property="og:url" content="[SITE_URL]" />
+  <meta property="og:image" content="[OG_IMAGE_URL]" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mayank Gohil — Developer Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Portfolio of Mayank Gohil — Second-Year Computer Engineering Student at SVIT, Gujarat."
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- =========================================================================
+       FONTS (Fontshare: Cabinet Grotesk 800/700/400 & Satoshi 500/700)
+       ========================================================================= -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link
+    href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700,400&f[]=satoshi@500,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- =========================================================================
+       ICONS (Iconify Web Component — Lucide set)
+       ========================================================================= -->
+  <script
+    src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"
+    defer
+  ></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================================
+       SECTION 1: FIXED 80PX HEADER & NAVIGATION
+       ========================================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="Mayank Gohil home">
+        <span class="brand-icon" aria-hidden="true">
+          <iconify-icon icon="lucide:zap" width="20" height="20"></iconify-icon>
+        </span>
+        <span class="brand-text" id="brand-logo-text">MAYANK.DEV</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list" id="desktop-nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions (Theme Toggle, Resume, Mobile Hamburger) -->
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+          title="Invert yellow & charcoal theme"
+        >
+          <iconify-icon icon="lucide:moon" width="18" height="18" id="theme-icon" aria-hidden="true"></iconify-icon>
+        </button>
+
+        <a
+          href="[RESUME_URL]"
+          id="header-resume-btn"
+          class="btn btn-secondary btn-sm hide-mobile"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <iconify-icon icon="lucide:file-text" width="16" height="16" aria-hidden="true"></iconify-icon>
+          <span>Resume</span>
+        </a>
+
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="icon-btn mobile-only"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <iconify-icon icon="lucide:menu" width="22" height="22" id="menu-toggle-icon" aria-hidden="true"></iconify-icon>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list" id="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-ctas">
+          <a
+            href="[RESUME_URL]"
+            id="mobile-resume-btn"
+            class="btn btn-secondary btn-full"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <iconify-icon icon="lucide:file-text" width="18" height="18" aria-hidden="true"></iconify-icon>
+            <span>Download Resume</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =======================================================================
+         SECTION 2: HERO SECTION (Yellow + 10% Dot Pattern + Code Mockup)
+         ======================================================================= -->
+    <section id="hero" class="hero-section bg-accent bg-dots">
+      <!-- Swinging Spider-Man: small at top under navbar on mobile, top-right on desktop -->
+      <div class="spidey-stage" aria-hidden="true">
+        <div class="container spidey-stage-inner">
+          <div class="spidey-container">
+            <div class="rope center">
+              <div class="legs center">
+                <div class="boot-l"></div>
+                <div class="boot-r"></div>
+              </div>
+              <div class="costume center">
+                <div class="spider">
+                  <div class="s1 center"></div>
+                  <div class="s2 center"></div>
+                  <div class="s3"></div>
+                  <div class="s4"></div>
+                </div>
+                <div class="belt center"></div>
+                <div class="hand-r"></div>
+                <div class="hand-l"></div>
+                <div class="neck center"></div>
+                <div class="mask center">
+                  <div class="eye-l"></div>
+                  <div class="eye-r"></div>
+                </div>
+                <div class="cover center"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-badge" id="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>OPEN TO INTERNSHIPS / FREELANCE</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            I BUILD <span class="text-outline">BOLD</span> THINGS FOR THE WEB
+          </h1>
+
+          <div class="hero-intro-row">
+            <div class="hero-photo-band" id="hero-photo-band">
+              <div class="hero-photo-frame nb-shadow-8">
+                <img
+                  src="assets/mayank-profile.jpg"
+                  alt="Mayank Gohil, Second-Year Computer Engineering Student"
+                  class="hero-photo"
+                  width="768"
+                  height="1024"
+                />
+              </div>
+            </div>
+            <p class="hero-intro" id="hero-intro">
+              Hi, I'm Mayank Gohil — Second-Year Computer Engineering Student at SVIT, Gujarat, building web applications, APIs, databases, and AI-integrated solutions.
+            </p>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-dark" id="hero-primary-cta">
+              <span>View Projects</span>
+              <iconify-icon icon="lucide:arrow-right" width="18" height="18" aria-hidden="true"></iconify-icon>
+            </a>
+            <a href="#contact" class="btn btn-light" id="hero-secondary-cta">
+              <iconify-icon icon="lucide:mail" width="18" height="18" aria-hidden="true"></iconify-icon>
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Code-Editor / Profile-Card Mockup with Traffic-Light Dots -->
+        <div class="hero-mockup-wrap reveal">
+          <div class="code-mockup nb-shadow-12" aria-label="Developer profile code snippet">
+            <div class="mockup-bar">
+              <div class="traffic-lights" aria-hidden="true">
+                <span class="tl-dot tl-red"></span>
+                <span class="tl-dot tl-yellow"></span>
+                <span class="tl-dot tl-green"></span>
+              </div>
+              <span class="mockup-filename" id="mockup-filename">mayank.config.ts</span>
+              <span class="mockup-lang">TS</span>
+            </div>
+            <div class="mockup-body">
+              <pre class="code-pre"><code id="mockup-code-lines"></code></pre>
+            </div>
+            <div class="mockup-footer">
+              <span class="mockup-status-pill" id="mockup-footer-status">
+                SECOND-YEAR CE STUDENT • SVIT, GUJARAT
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 3: INFINITE TECH STACK MARQUEE
+         ======================================================================= -->
+    <section class="marquee-band" aria-label="Technology stack">
+      <div class="marquee-viewport">
+        <div class="marquee-track" id="marquee-track">
+          <!-- Populated and duplicated cleanly by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 4: ABOUT ME (Before / Problem I Solve vs. How I Work)
+         ======================================================================= -->
+    <section id="about" class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" id="about-eyebrow">ABOUT ME</span>
+          <h2 class="section-title" id="about-heading">ENGINEERING WITH CLARITY &amp; CRAFT</h2>
+        </div>
+
+        <div class="about-bio-card nb-shadow-8 reveal">
+          <div class="about-bio-meta">
+            <span class="meta-chip">
+              <iconify-icon icon="lucide:map-pin" width="15" height="15" aria-hidden="true"></iconify-icon>
+              <span id="about-location">SVIT, Gujarat</span>
+            </span>
+            <span class="meta-chip">
+              <iconify-icon icon="lucide:terminal" width="15" height="15" aria-hidden="true"></iconify-icon>
+              <span id="about-focus">Second-Year Computer Engineering Student</span>
+            </span>
+          </div>
+          <p class="about-bio-text" id="about-bio"></p>
+        </div>
+
+        <div class="comparison-grid">
+          <!-- Dashed Gray Card: Before / Problem I Solve -->
+          <article class="compare-card compare-card-problem reveal">
+            <div class="compare-badge">
+              <iconify-icon icon="lucide:alert-circle" width="18" height="18" aria-hidden="true"></iconify-icon>
+              <span id="problem-label">BEFORE / PROBLEM I SOLVE</span>
+            </div>
+            <h3 class="compare-title" id="problem-title">Cluttered UIs &amp; fragile backends</h3>
+            <ul class="compare-list" id="problem-list"></ul>
+          </article>
+
+          <!-- Yellow Card: How I Work -->
+          <article class="compare-card compare-card-work bg-accent bg-dots nb-shadow-8 reveal">
+            <div class="compare-badge compare-badge-dark">
+              <iconify-icon icon="lucide:check-circle-2" width="18" height="18" aria-hidden="true"></iconify-icon>
+              <span id="work-label">HOW I WORK</span>
+            </div>
+            <h3 class="compare-title" id="work-title">Structured systems, bold execution</h3>
+            <ul class="compare-list" id="work-list"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 5: SKILLS GRID (3 to 6 Cards)
+         ======================================================================= -->
+    <section id="skills" class="section section-muted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" id="skills-eyebrow">TOOLKIT</span>
+          <h2 class="section-title" id="skills-heading">SKILLS &amp; CAPABILITIES</h2>
+          <p class="section-subtitle" id="skills-subheading"></p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Skill cards rendered from PORTFOLIO_DATA.skills.items -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 6: MY PROCESS (Dark 3-Step Section with Connecting Line)
+         ======================================================================= -->
+    <section id="process" class="section section-dark">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-eyebrow eyebrow-light" id="process-eyebrow">WORKFLOW</span>
+          <h2 class="section-title" id="process-heading">HOW AN IDEA BECOMES LIVE</h2>
+        </div>
+
+        <div class="process-steps" id="process-steps">
+          <!-- 3 numbered step circles joined by connecting line -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 7: FEATURED PROJECTS (Sage, Raised Yellow, Dark Cards)
+         ======================================================================= -->
+    <section id="projects" class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" id="projects-eyebrow">SELECTED WORK</span>
+          <h2 class="section-title" id="projects-heading">FEATURED PROJECTS</h2>
+          <p class="section-subtitle" id="projects-subheading"></p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- 3 project cards rendered from PORTFOLIO_DATA.projects.items -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 8: EDUCATION, EXPERIENCE & ACHIEVEMENTS (Asymmetric Corners)
+         ======================================================================= -->
+    <section id="experience" class="section section-sage">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" id="experience-eyebrow">CREDENTIALS &amp; MILESTONES</span>
+          <h2 class="section-title" id="experience-heading">EDUCATION, EXPERIENCE &amp; ACHIEVEMENTS</h2>
+          <p class="section-subtitle" id="experience-subheading"></p>
+        </div>
+
+        <div class="experience-grid" id="experience-grid">
+          <!-- Asymmetric corner cards rendered from PORTFOLIO_DATA.experience.cards -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 9: FINAL CTA & CONTACT FORM (Yellow + 10% Dot Pattern)
+         ======================================================================= -->
+    <section id="contact" class="section bg-accent bg-dots">
+      <div class="container contact-grid">
+        <div class="contact-cta reveal">
+          <span class="section-eyebrow" id="contact-badge">LET'S CONNECT</span>
+          <h2 class="contact-title" id="contact-title">
+            LET'S BUILD <span class="text-outline">SOMETHING BOLD</span>
+          </h2>
+          <p class="contact-subtitle" id="contact-subtitle"></p>
+
+          <div class="contact-buttons">
+            <a href="mailto:mayankkumar.gohil6474@gmail.com" id="contact-email-btn" class="btn btn-dark">
+              <iconify-icon icon="lucide:mail" width="18" height="18" aria-hidden="true"></iconify-icon>
+              <span>Email Me</span>
+            </a>
+            <a
+              href="[LINKEDIN_URL]"
+              id="contact-linkedin-btn"
+              class="btn btn-light"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <iconify-icon icon="lucide:linkedin" width="18" height="18" aria-hidden="true"></iconify-icon>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Optional Working Contact Form (Formspree or mailto fallback) -->
+        <div class="contact-form-card nb-shadow-12 reveal">
+          <h3 class="form-card-title">Send a Direct Message</h3>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-field">
+              <label for="sender-name" class="form-label">Your Name</label>
+              <input
+                type="text"
+                id="sender-name"
+                name="name"
+                class="form-input"
+                placeholder="Jane Doe"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="sender-email" class="form-label">Your Email</label>
+              <input
+                type="email"
+                id="sender-email"
+                name="email"
+                class="form-input"
+                placeholder="jane@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="sender-message" class="form-label">Project or Opportunity</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                class="form-input form-textarea"
+                placeholder="Tell me a bit about what you're building..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-dark btn-full" id="contact-submit-btn">
+              <span>Send Message</span>
+              <iconify-icon icon="lucide:send" width="17" height="17" aria-hidden="true"></iconify-icon>
+            </button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       SECTION 10: FOOTER
+       ========================================================================= -->
+  <footer class="site-footer section-dark">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo footer-logo" aria-label="Back to top">
+          <span class="brand-icon" aria-hidden="true">
+            <iconify-icon icon="lucide:zap" width="20" height="20"></iconify-icon>
+          </span>
+          <span class="brand-text" id="footer-logo-text">MAYANK.DEV</span>
+        </a>
+        <p class="footer-bio" id="footer-bio"></p>
+      </div>
+
+      <div class="footer-links-group">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links" id="footer-nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials-group">
+        <h3 class="footer-heading">Connect</h3>
+        <div class="footer-socials" id="footer-socials">
+          <!-- Social icon buttons rendered from PORTFOLIO_DATA.footer.socials -->
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">
+        &copy; <span id="current-year">2026</span> <span id="footer-owner">Mayank Gohil</span>. Built with Neo-Brutalist craft.
+      </p>
+      <a href="#top" class="back-to-top">
+        <span>Back to top</span>
+        <iconify-icon icon="lucide:arrow-up" width="15" height="15" aria-hidden="true"></iconify-icon>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Data & Application Scripts (classic scripts so file:// works cleanly) -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
